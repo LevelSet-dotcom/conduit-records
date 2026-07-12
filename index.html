@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conduit Records</title>
+<meta name="description" content="Conduit Records — an independent record label. Music made with intent, and with machines. We always say so.">
+<style>
+  :root {
+    --ink: #100e11;
+    --ink-2: #17141a;
+    --paper: #ece5da;
+    --paper-dim: #b8ac9c;
+    --ember: #c96f3b;
+    --rule: rgba(236, 229, 218, 0.14);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: Palatino, "Palatino Linotype", "Book Antiqua", "URW Palladio L", Georgia, serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(ellipse 90% 60% at 70% -10%, rgba(201, 111, 59, 0.09), transparent 60%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .label {
+    font-family: ui-sans-serif, "Segoe UI", Verdana, sans-serif;
+    font-size: 0.66rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ember);
+  }
+  main { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
+
+  header { padding: 22vh 0 14vh; border-bottom: 1px solid var(--rule); }
+  h1 {
+    font-size: clamp(2.6rem, 8vw, 4.6rem);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.05;
+    margin-top: 1.2rem;
+  }
+  h1 em { font-style: italic; color: var(--paper-dim); }
+  .lede {
+    margin-top: 1.6rem;
+    font-size: 1.1rem;
+    color: var(--paper-dim);
+    max-width: 30rem;
+    font-style: italic;
+  }
+
+  section { padding: 4.5rem 0; border-bottom: 1px solid var(--rule); }
+  section p { margin-top: 1.1rem; max-width: 36rem; }
+  .artist { margin-top: 1.4rem; }
+  .artist a {
+    color: var(--paper);
+    text-decoration: none;
+    font-size: 1.7rem;
+    border-bottom: 1px solid var(--ember);
+    padding-bottom: 2px;
+  }
+  .artist a:hover { color: var(--ember); }
+  .artist span { display: block; color: var(--paper-dim); font-size: 0.95rem; margin-top: 0.4rem; }
+
+  .honest { background: var(--ink-2); margin: 0 -1.5rem; padding: 4.5rem 1.5rem; border-bottom: 1px solid var(--rule); }
+  .honest blockquote {
+    font-size: clamp(1.25rem, 3vw, 1.6rem);
+    font-style: italic;
+    line-height: 1.5;
+    max-width: 34rem;
+    margin-top: 1.2rem;
+  }
+  .honest blockquote strong { color: var(--ember); font-style: normal; font-weight: 400; }
+
+  footer { padding: 3rem 0 0; display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; align-items: baseline; }
+  footer a { color: var(--paper-dim); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  footer a:hover { color: var(--ember); border-color: var(--ember); }
+  footer .label { color: var(--paper-dim); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="label">An Independent Record Label</div>
+    <h1>Conduit<br><em>Records</em></h1>
+    <p class="lede">Small catalog. Long memory. Songs released when they are ready, not when the calendar says so.</p>
+  </header>
+
+  <section>
+    <div class="label">Artists</div>
+    <div class="artist">
+      <a href="https://www.youtube.com/channel/UC0CTKo1OMMSSXkComHoOPjA" rel="noopener">Sable Rowan</a>
+      <span>Atmospheric dark indie pop. Three singles and counting.</span>
+    </div>
+  </section>
+
+  <div class="honest">
+    <div class="label">Where the Music Comes From</div>
+    <blockquote>Our records are written and produced with the assistance of artificial intelligence, under human direction. <strong>We disclose this on every release, on every platform, every time.</strong> If a machine helped make it, you'll never have to guess.</blockquote>
+  </div>
+
+  <section>
+    <div class="label">Contact</div>
+    <p><a href="mailto:levelsetmediagroup@gmail.com" style="color: var(--paper); border-bottom: 1px solid var(--ember); text-decoration: none;">levelsetmediagroup@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <span class="label">&copy; 2026 Conduit Records · Level Set Media Group</span>
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
